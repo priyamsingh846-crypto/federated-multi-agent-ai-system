@@ -1,0 +1,66 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Machine learning generated models
+*.pt
+*.pth
+*.pkl
+
+# Temporary files and backups
+*.bak
+*.log
+*.tmp
+
+# Large installation packages
+torch_test/
+*.whl
+
+# Runtime training status (keep actual CSV results)
+results/training_status.json
+
+# Frontend generated files
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Diagnostic output
+diagnostic-report.txt
+numpy-check.txt
+windows-security-check.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Historical source backups
+*.backup*
+*_backup_*
+*_before_*
+*.before_*
+
+# Additional local build and diagnostic output
+*.log
+frontend/build-output.txt
+
+# Python temporary files
+*.py[cod]
